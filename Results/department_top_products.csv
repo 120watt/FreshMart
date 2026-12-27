@@ -1,0 +1,64 @@
+"department","product_name","total_sales"
+"alcohol","Sauvignon Blanc",740
+"alcohol","Chardonnay",579
+"alcohol","Cabernet Sauvignon",566
+"babies","Baby Food Stage 2 Blueberry Pear & Purple Carrot",799
+"babies","Spinach Peas & Pear Stage 2 Baby Food",783
+"babies","Gluten Free SpongeBob Spinach Littles",636
+"bakery","100% Whole Wheat Bread",5640
+"bakery","Organic Bread with 21 Whole Grains",2087
+"bakery","Ezekiel 4:9 Bread Organic Sprouted Whole Grain",1659
+"beverages","Sparkling Water Grapefruit",7016
+"beverages","Spring Water",5202
+"beverages","Lime Sparkling Water",4255
+"breakfast","Honey Nut Cheerios",2422
+"breakfast","Organic Old Fashioned Rolled Oats",1910
+"breakfast","Raisin Bran Cereal",1438
+"bulk","Dried Mango",923
+"bulk","Organic Rolled Oats",599
+"bulk","Organic Black Mission Figs",273
+"canned goods","Organic Black Beans",3562
+"canned goods","Organic Garbanzo Beans",2815
+"canned goods","No Salt Added Black Beans",2581
+"dairy eggs","Organic Whole Milk",12726
+"dairy eggs","Organic Half & Half",7145
+"dairy eggs","Half & Half",6337
+"deli","Original Hummus",6587
+"deli","Uncured Genoa Salami",3896
+"deli","Organic Extra Firm Tofu",2674
+"dry goods pasta","Marinara Sauce",1890
+"dry goods pasta","Organic Tomato Basil Pasta Sauce",1525
+"dry goods pasta","Basil Pesto",1453
+"frozen","Blueberries",5295
+"frozen","Organic Broccoli Florets",3048
+"frozen","Organic Whole Strawberries",2875
+"household","100% Recycled Paper Towels",2544
+"household","Sustainably Soft Bath Tissue",1708
+"household","Aluminum Foil",1036
+"international","Organic Sea Salt Roasted Seaweed Snacks",944
+"international","Taco Seasoning",821
+"international","New Mexico Taco Skillet Sauce For Chicken",389
+"meat seafood","Boneless Skinless Chicken Breasts",4662
+"meat seafood","Ground Turkey Breast",2444
+"meat seafood","Boneless Skinless Chicken Breast",2070
+"missing","Organic Riced Cauliflower",732
+"missing","Peanut Butter Ice Cream Cup",190
+"missing","Organic Celery Bunch",171
+"other","Roasted Almond Butter",377
+"other","Light CocoWhip! Coconut Whipped Topping",157
+"other","93/7 Ground Beef",111
+"pantry","Extra Virgin Olive Oil",4548
+"pantry","Creamy Almond Butter",1950
+"pantry","Creamy Peanut Butter",1834
+"personal care","Lavender Hand Soap",567
+"personal care","Lemon Verbena Hand Soap",453
+"personal care","Premium Epsom Salt",398
+"pets","Grain Free Chicken Formula Cat Food",176
+"pets","Grain Free Turkey & Salmon Formula Cat Food",150
+"pets","Instant Action Cat Litter",145
+"produce","Banana",43961
+"produce","Bag of Organic Bananas",35043
+"produce","Organic Strawberries",24418
+"snacks","Lightly Salted Baked Snap Pea Crisps",2302
+"snacks","Sea Salt Pita Chips",1583
+"snacks","Original Veggie Straws",1531
